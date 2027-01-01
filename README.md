@@ -40,13 +40,11 @@ The package is not on Packagist yet. Add the GitHub repository to the `composer.
 }
 ```
 
-Then install the package from the `main` branch:
+Then install the package. Composer gets the newest release tag:
 
 ```bash
-composer require snapsbrew/snapsbrew-php:dev-main
+composer require snapsbrew/snapsbrew-php
 ```
-
-The repository has no release tag yet. Thus `composer require snapsbrew/snapsbrew-php` without `:dev-main` fails. The `:dev-main` suffix lets Composer install the branch, also when `minimum-stability` is `stable`.
 
 The repository is public, so Composer needs no token. If GitHub limits the API requests of Composer, give Composer a GitHub token:
 
